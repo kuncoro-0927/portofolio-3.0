@@ -18,7 +18,7 @@ export default function AboutMe() {
 
       <div ref={divref} className="flex flex-col mt-6 gap-2">
         <h1 className="text-3xl font-medium "> Hi, I&apos;m Kuncoro</h1>
-        <span className="text-xl font-normal">Frontend Developer</span>
+        <span className="text-xl font-normal">Website Developer</span>
       </div>
 
       <div ref={div2ref} className="mt-6 flex flex-col gap-3">

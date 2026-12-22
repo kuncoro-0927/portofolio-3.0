@@ -12,8 +12,8 @@ const interSans = Inter_Tight({
 
 export const metadata: Metadata = {
   title: {
-    default: "Kuncoro | Frontend Developer",
-    template: "%s | Nama Kamu",
+    default: "Kuncoro | Website Developer",
+    template: "%s | Khitan Hesthi Kuncoro",
   },
   description:
     "Portofolio web developer: landing page, company profile, dan custom web.",

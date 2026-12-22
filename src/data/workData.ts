@@ -16,13 +16,34 @@ export type Project = {
 
 export const workData: Project[] = [
   {
+    slug: "ad-banner-inventory",
+    title: "Ad Banner Inventory",
+    subtitle: "Digital ad slot ratecard for Suara.com",
+    description:
+      "A ratecard landing page showcasing Suara.com's ad inventory by category, helping prospective advertisers explore banner formats and placements in one clean, easy-to-browse page.",
+    category: "Landing Page",
+    role: "Frontend Developer",
+    company: "Suara.com",
+    year: 2026,
+    image: "/images/project/ads-inventory/mockup.webp",
+    images: [
+      "/images/project/ads-inventory/home.webp",
+      "/images/project/ads-inventory/img2.webp",
+      "/images/project/ads-inventory/img3.webp",
+    ],
+    techStack: ["HTML", "Tailwind CSS", "JavaScript"],
+    liveUrl: "https://inventory.arkadia.me/",
+    repoUrl: "https://github.com/MaulanaHidayatulloh/Inventory-Iklan-Suara-V2",
+  },
+
+  {
     slug: "top-up-suara",
     title: "Top Up Suara",
     subtitle: "Online Top Up & Bill Payment Website",
-    description:
-      "Top Up Suara is a multi-page top up and bill payment website built for Suara.com, covering e-wallets (GoPay, DANA, OVO, and more), mobile credit, data packages, PLN, and BPJS. It features a complete six-step transaction flow, from choosing a service and entering account details to selecting a payment method (e-wallet, QRIS, or bank virtual account), payment confirmation, and a transaction summary. Built with HTML, Tailwind CSS, and JavaScript, it uses shared page templates driven by a service config to keep the codebase maintainable, and is optimized for performance with WebP images and self-hosted fonts.",
     category: "Website",
     role: "Frontend Developer",
+    description:
+      "The front end of a multi-page top up and bill payment website for Suara.com, covering e-wallets (GoPay, DANA, OVO, and more), mobile credit, data packages, PLN, and BPJS. I built the interface for a six-step flow, from choosing a service and entering account details to selecting a payment method, confirming payment, and viewing the transaction summary. Built with HTML, Tailwind CSS, and JavaScript, with shared page templates driven by a service config, WebP images, and self-hosted fonts. The transaction and payment system is not part of my scope.",
     company: "Suara.com",
     year: 2026,
     image: "/images/project/topup-suara/mockup.webp",
@@ -33,8 +54,29 @@ export const workData: Project[] = [
       "/images/project/topup-suara/img4.webp",
     ],
     techStack: ["HTML", "Tailwind CSS", "JavaScript"],
-    liveUrl: "https://top-up-suaracom.vercel.app/",
-    repoUrl: "",
+    liveUrl: "https://topup.suara.com/",
+    repoUrl: "https://github.com/kuncoro-0927/top-up-suara.com",
+  },
+
+  {
+    slug: "suara-islam",
+    title: "Suara Islam",
+    subtitle: "Daily Islamic worship and reference portal",
+    description:
+      "An Islamic website that brings together the Quran, hadith, daily prayers, tahlil, Asmaul Husna, a calendar, and prayer times in one place. Built with Next.js, React, and Tailwind CSS, using data from the myQuran API.",
+    category: "Website",
+    role: "Frontend Developer",
+    company: "Suara.com",
+    year: 2026,
+    image: "/images/project/suara-islam/mockup.webp",
+    images: [
+      "/images/project/suara-islam/img1.webp",
+      "/images/project/suara-islam/img2.webp",
+      "/images/project/suara-islam/img3.webp",
+    ],
+    techStack: ["Next.js", "Tailwind CSS", "JavaScript"],
+    liveUrl: "https://islam.suara.com/",
+    repoUrl: "https://github.com/kuncoro-0927/suara-islam",
   },
 
   {
@@ -46,7 +88,7 @@ export const workData: Project[] = [
       "A GEO (Generative Engine Optimization) service presentation for Arkadia Digital Media, built to help brands get cited by AI search engines such as ChatGPT, Google AI, Perplexity, and Copilot. It covers the shift from SEO to GEO, a three-tier engagement model (Diagnostic, Implementation, AI Narrative), internal tools for content audit, content creation, and monitoring, and a KPI framework tracking citation rate, AI referral traffic, and conversion. A case study on AI narrative management shows how GEO-formatted Suara.com articles changed the way AI Overview describes a brand.",
     category: "Landing Page",
     role: "Frontend Developer",
-    company: "Arkadia Digital Media (Suara.com)",
+    company: "Suara.com",
     year: 2026,
     image: "/images/project/GEO-suara/mockup.webp",
     images: [
@@ -55,9 +97,30 @@ export const workData: Project[] = [
       "/images/project/GEO-suara/img3.webp",
       "/images/project/GEO-suara/img4.webp",
     ],
-    techStack: ["GEO", "Technical SEO", "Schema Markup", "GA4"],
+    techStack: ["HTML", "Tailwind CSS", "JavaScript"],
     liveUrl: "https://geo-suaracom.vercel.app/", // isi kalau ada
     repoUrl: "", // isi kalau ada
+  },
+
+  {
+    slug: "gemi-ai",
+    title: "Gemi AI",
+    subtitle: "AI-powered personal finance app",
+    description:
+      'A personal finance app for keeping track of your budget, balance, and expenses, with AI assistance for smarter money habits. The name comes from the Javanese saying "gemi nastiti ngati ati", about being thrifty and careful. Built with Next.js, Supabase, and Tailwind CSS.',
+    category: "Web App",
+    role: "Fullstack Developer",
+    company: "Personal Project",
+    year: 2026,
+    image: "/images/project/gemi-ai/mockup2.webp",
+    images: [
+      "/images/project/gemi-ai/img1.webp",
+      "/images/project/gemi-ai/img2.webp",
+      "/images/project/gemi-ai/img3.webp",
+    ],
+    techStack: ["Next.js", "Tailwind CSS", "Supabase", "TypeScript"],
+    liveUrl: "https://gemi-ai-finance.vercel.app",
+    repoUrl: "https://github.com/kuncoro-0927/spendly",
   },
   {
     slug: "kalmia-coffee",
@@ -107,7 +170,7 @@ export const workData: Project[] = [
     subtitle: "Agrotourism Ticket Booking Platform",
     description:
       "Cultivo is a web platform that helps users discover and book nature tourism and agricultural destinations across Indonesia. The website showcases various attractions, enables online ticket booking, and delivers an educational and enjoyable experience.",
-    category: "Booking App",
+    category: "Web App",
     role: "Fullstack Developer",
     company: "Infinite Learning",
     year: 2024,

@@ -12,7 +12,7 @@ export default function AnotherProjectSection({ others }: Props) {
   return (
     <section className=" mt-8 lg:mt-16">
       <h2 ref={h2ref} className="text-2xl font-medium">
-        Project lainnya
+        Other Projects
       </h2>
       <div className="mt-6 grid gap-6 md:grid-cols-2">
         {others.map((p) => (

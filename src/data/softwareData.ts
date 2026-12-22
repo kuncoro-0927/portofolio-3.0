@@ -6,6 +6,11 @@ export type TechItem = {
 
 export const techStack: TechItem[] = [
   {
+    name: "Next.js",
+    role: "React Framework",
+    image: "/images/software/nextjs.svg",
+  },
+  {
     name: "React",
     role: "UI Library",
     image: "/images/software/react.svg",
@@ -40,9 +45,9 @@ export const techStack: TechItem[] = [
     role: "Version Control",
     image: "/images/software/git.svg",
   },
-  {
-    name: "Figma",
-    role: "Design Tool",
-    image: "/images/software/figma.svg",
-  },
+  // {
+  //   name: "Figma",
+  //   role: "Design Tool",
+  //   image: "/images/software/figma.svg",
+  // },
 ];
