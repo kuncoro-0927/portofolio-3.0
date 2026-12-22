@@ -32,7 +32,7 @@ export default function Contact() {
                 type="text"
                 id="name"
                 className="border border-white/10 bg-hitam px-4 py-3"
-                placeholder="Cristiano Ronaldo"
+                placeholder="Your Name"
               />
             </div>
             <div className="flex flex-col gap-3">
@@ -47,7 +47,7 @@ export default function Contact() {
                 type="email"
                 id="email"
                 className="border border-white/10 bg-hitam px-4 py-3"
-                placeholder="cristianoronaldo@gmail.com"
+                placeholder="youremail@gmail.com"
               />
             </div>
           </div>
