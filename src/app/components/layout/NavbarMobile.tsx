@@ -73,6 +73,7 @@ export default function NavbarMobile() {
                   >
                     <Link
                       href={link.href}
+                      onClick={() => setOpen(false)}
                       className="transition-colors duration-300"
                     >
                       {link.label}
@@ -99,6 +100,7 @@ export default function NavbarMobile() {
               <Link
                 target="_blank"
                 aria-label="Linkedin"
+                onClick={() => setOpen(false)}
                 rel="noopener noreferrer"
                 href="https://www.linkedin.com/in/khitan-hesthi-kuncoro"
                 className=""
@@ -108,6 +110,7 @@ export default function NavbarMobile() {
               <Link
                 target="_blank"
                 aria-label="Github"
+                onClick={() => setOpen(false)}
                 rel="noopener noreferrer"
                 href="https://github.com/kuncoro-0927"
               >
@@ -116,6 +119,7 @@ export default function NavbarMobile() {
               <Link
                 aria-label="Instagram"
                 target="_blank"
+                onClick={() => setOpen(false)}
                 rel="noopener noreferrer"
                 href=""
               >

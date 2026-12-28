@@ -85,7 +85,7 @@ export const workData: Project[] = [
     subtitle:
       "Positioning Brand in the AI Search Era: From Citation to Conversion",
     description:
-      "A GEO (Generative Engine Optimization) service presentation for Arkadia Digital Media, built to help brands get cited by AI search engines such as ChatGPT, Google AI, Perplexity, and Copilot. It covers the shift from SEO to GEO, a three-tier engagement model (Diagnostic, Implementation, AI Narrative), internal tools for content audit, content creation, and monitoring, and a KPI framework tracking citation rate, AI referral traffic, and conversion. A case study on AI narrative management shows how GEO-formatted Suara.com articles changed the way AI Overview describes a brand.",
+      "Landing page for Suara.com's Generative Engine Optimization (GEO) service, which helps brands get cited by AI search engines like ChatGPT, Google AI, and Perplexity. I designed the UI and built the frontend with HTML, Tailwind CSS, and JavaScript.",
     category: "Landing Page",
     role: "Frontend Developer",
     company: "Suara.com",
