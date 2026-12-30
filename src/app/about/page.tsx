@@ -27,7 +27,7 @@ export default function About() {
           />
 
           <ExperienceCard
-            role="Web Developer"
+            role="Fullstack Developer"
             year="Sep 2024 - Dec 2025"
             company="Infinite Learning Indonesia"
           />

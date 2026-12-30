@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s | Khitan Hesthi Kuncoro",
   },
   description:
-    "Portofolio web developer: landing page, company profile, dan custom web.",
+    "Portofolio Fullstack Web Developer: landing page, company profile, dan custom web.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
